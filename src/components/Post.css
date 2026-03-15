@@ -1,0 +1,241 @@
+.post {
+    background-color: var(--bg-card);
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 16px;
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+}
+
+.post-author-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--border-light);
+    background-color: #F8E9DE;
+}
+
+.author-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.author-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0;
+}
+
+.author-location {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.post-time {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.post-image-container {
+    width: 100%;
+    aspect-ratio: 4/5;
+    background-color: #E2DBD5;
+    /* Placeholder color before load */
+    overflow: hidden;
+}
+
+.post-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+}
+
+.action-group {
+    display: flex;
+    gap: 16px;
+}
+
+.action-btn-post {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.action-count {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.post-content {
+    padding: 0 16px;
+}
+
+.post-text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.post-hashtags {
+    font-size: 14px;
+    color: var(--link-color);
+    margin-bottom: 12px;
+}
+
+.hashtag {
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.post-ai-section {
+    padding: 0 16px;
+}
+
+.ai-toggle-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.view-ai-btn {
+    font-size: 14px;
+    font-weight: 600;
+    color: #557A95;
+    padding: 4px 0;
+}
+
+.comments-preview {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+.ai-result-card {
+    background-color: #FDF4E6;
+    border: 1px solid #F0D9C8;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin-top: 8px;
+    display: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ai-result-card.active {
+    display: block;
+    animation: slideIn 0.3s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ai-result-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.gov-logo-placeholder {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid #557A95;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gov-logo-inner {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #E66A63;
+    position: relative;
+}
+
+.gov-logo-inner::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #FDF4E6;
+}
+
+.ai-result-title {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ai-result-title strong {
+    font-size: 15px;
+    color: #31140F;
+}
+
+.ai-status.badge {
+    font-size: 12px;
+    background-color: #E66A63;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.download-btn {
+    color: #557A95;
+    padding: 4px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.download-btn:hover {
+    background-color: #F0D9C8;
+}
+
+.ai-action-text {
+    font-size: 13px;
+    color: var(--text-main);
+    line-height: 1.4;
+    margin: 0;
+    padding-left: 44px;
+    /* Align with text, skipping logo */
+}

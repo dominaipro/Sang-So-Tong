@@ -1,0 +1,57 @@
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background-color: var(--bg-main);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Georgia', serif;
+    /* A classic serif font to match the image style */
+    font-size: 28px;
+    font-weight: bold;
+    color: #31140F;
+    /* Very dark rich brown/red */
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.notification-btn {
+    position: relative;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 0px;
+    right: 2px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--accent-red);
+    border-radius: 50%;
+    border: 1px solid var(--bg-main);
+}
+
+.add-btn-top {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.plus-icon {
+    border-radius: 6px;
+}

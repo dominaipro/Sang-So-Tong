@@ -1,0 +1,54 @@
+.bottom-nav {
+    position: absolute;
+    /* Using absolute inside relative root container */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: var(--bg-main);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid var(--border-light);
+    z-index: 20;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: #728A7C;
+    /* A slightly muted green-grey from the image */
+    width: 60px;
+}
+
+.nav-item.active {
+    color: #4A6E55;
+}
+
+.nav-item span {
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.nav-item-fab-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+}
+
+.nav-fab {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--accent-red);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(230, 106, 99, 0.4);
+    transform: translateY(-8px);
+    /* Elevate slightly to pop out */
+}
